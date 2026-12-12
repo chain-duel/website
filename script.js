@@ -1,3 +1,4 @@
+if (typeof Swiper !== 'undefined') {
 const swiper = new Swiper('.events', {
   effect: 'coverflow',
   speed: 700,
@@ -75,6 +76,7 @@ swiper.on('slideChangeTransitionStart', () => {
     lastActiveSlide = nextActive;
   }, 30);
 });
+}
 
 const navSectionLinks = [...document.querySelectorAll('.navbar-menu a[href^="#"]')];
 const navToggleButton = document.querySelector('.navbar-toggle');
